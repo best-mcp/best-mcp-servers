@@ -13,9 +13,19 @@
 
 ## Free tools
 
-- [Config generator](https://bestmcp.it/pages/free-tools/?utm_source=github&utm_medium=readme): MCP config for each client
-- [Token counter](https://bestmcp.it/pages/free-tools/?utm_source=github&utm_medium=readme): context cost of a server's tools
-- [Server checker](https://bestmcp.it/pages/free-tools/?utm_source=github&utm_medium=readme): test a remote MCP server
+Free to use on bestmcp.it, all in one place on the [free tools page](https://bestmcp.it/pages/free-tools/?utm_source=github&utm_medium=readme).
+
+- [Config generator](https://bestmcp.it/pages/mcp-config-generator/?utm_source=github&utm_medium=readme): MCP config for Claude, Cursor, VS Code and other clients
+- [Install buttons](https://bestmcp.it/pages/mcp-install-buttons/?utm_source=github&utm_medium=readme): one click install buttons for your README
+- [Token counter](https://bestmcp.it/pages/mcp-token-counter/?utm_source=github&utm_medium=readme): context cost of a server's tools
+- [Server checker](https://bestmcp.it/pages/mcp-server-checker/?utm_source=github&utm_medium=readme): test a remote MCP server
+- [Server compare](https://bestmcp.it/pages/mcp-server-compare/?utm_source=github&utm_medium=readme): two servers side by side
+- [Repo safety check](https://bestmcp.it/pages/mcp-repo-safety-check/?utm_source=github&utm_medium=readme): check a repository before you install it
+- [Social card](https://bestmcp.it/pages/mcp-social-card/?utm_source=github&utm_medium=readme): preview card for your server
+- [Email verifier](https://bestmcp.it/pages/mcp-email-verifier/?utm_source=github&utm_medium=readme): check if an email address is deliverable
+- [Email domain health check](https://bestmcp.it/pages/email-domain-health-check/?utm_source=github&utm_medium=readme): SPF, DKIM and DMARC for a domain
+- [Website screenshot](https://bestmcp.it/pages/website-screenshot-tool/?utm_source=github&utm_medium=readme): capture a page as an image
+- [PDF, DOCX and XLSX to text](https://bestmcp.it/pages/pdf-docx-xlsx-to-text/?utm_source=github&utm_medium=readme): extract text and JSON from documents
 - [README badge](https://bestmcp.it/pages/badge/?utm_source=github&utm_medium=readme): show that your server is listed
 
 ## Categories

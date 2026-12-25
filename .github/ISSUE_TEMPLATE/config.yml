@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: List your own server
+    url: https://bestmcp.it/listings/create/?utm_source=github&utm_medium=issue
+    about: The submit form on bestmcp.it
+  - name: Sponsorship and partnerships
+    url: https://bestmcp.it/pages/advertise/?utm_source=github&utm_medium=issue
+    about: Advertise on bestmcp.it

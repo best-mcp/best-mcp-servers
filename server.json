@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.best-mcp/directory",
+  "title": "Best MCP directory",
+  "description": "Search 70,000+ MCP servers and get install commands and remote endpoints from bestmcp.it.",
+  "repository": { "url": "https://github.com/best-mcp/best-mcp-servers", "source": "github" },
+  "websiteUrl": "https://bestmcp.it",
+  "version": "1.0.0",
+  "remotes": [{ "type": "streamable-http", "url": "https://bestmcp.it/mcp" }]
+}

@@ -1,0 +1,13 @@
+name: Suggest a source
+description: A directory, registry or list of MCP servers we should read
+title: "Source: "
+labels: [suggest-source]
+body:
+  - type: input
+    attributes:
+      label: URL
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Why is it worth it?

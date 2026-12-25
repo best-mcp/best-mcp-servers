@@ -22,6 +22,7 @@ def clean(text, limit=110):
     """Third-party text going into a Markdown table: no markup, no links, no mentions."""
     text = html.unescape(re.sub(r"<[^>]+>", " ", text))
     text = re.sub(r"(https?://|www\.)\S+", "", text)
+    text = re.sub(r"\s+[\u2013\u2014]\s+|\u2014", ", ", text).replace("\u2013", "-")  # house style: no long dashes
     text = re.sub(r"[|<>\[\]`\\*_#]", " ", text).replace("@", "@\u200b")
     text = " ".join(text.split())
     return text if len(text) <= limit else text[: limit - 3].rstrip() + "..."

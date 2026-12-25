@@ -1,0 +1,14 @@
+name: Suggest a server
+description: An MCP server that is missing from bestmcp.it
+title: "Server: "
+labels: [suggest-server]
+body:
+  - type: input
+    attributes:
+      label: GitHub repository URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What does it do?

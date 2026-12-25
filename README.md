@@ -65,7 +65,7 @@ The 25 most starred servers across all categories. Updated every day.
 ## Just added
 
 <!-- latest:start -->
-- [AnyToSpeech](https://bestmcp.it/audio-processing/anytospeech/?utm_source=github&utm_medium=list): Generate speech, transcribe, translate, and analyze your voice — all in one place.
+- [AnyToSpeech](https://bestmcp.it/audio-processing/anytospeech/?utm_source=github&utm_medium=list): Generate speech, transcribe, translate, and analyze your voice, all in one place.
 - [Slidepost](https://bestmcp.it/social-media/slidepost/?utm_source=github&utm_medium=list): Make and edit TikTok and Instagram carousels for your app from Claude, Cursor or ChatGPT.
 - [Screenies](https://bestmcp.it/developer-tools/screenies/?utm_source=github&utm_medium=list): Generate, redesign, and localize App Store and Google Play screenshots from your app captures.
 - [Sawell: AI Job Agent](https://bestmcp.it/developer-tools/sawell-ai-job-agent/?utm_source=github&utm_medium=list): Your AI job agent: search jobs, save them and track your applications and Auto Apply on Sawell.

@@ -1,0 +1,16 @@
+name: Report a wrong listing
+description: Broken link, wrong data, or a server that should not be listed
+title: "Listing: "
+labels: [listing-error]
+body:
+  - type: input
+    attributes:
+      label: Listing URL
+      placeholder: https://bestmcp.it/category/server/
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true

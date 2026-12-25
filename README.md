@@ -33,11 +33,53 @@ Free to use on bestmcp.it, all in one place on the [free tools page](https://bes
 The 25 most starred servers across all categories. Updated every day.
 
 <!-- top:start -->
+| # | Server | Stars | Install | Description |
+|---|---|---|---|---|
+| 1 | [REA](https://bestmcp.it/command-line/rea/?utm_source=github&utm_medium=list) | 497,441 | `npx -y rea-agents` | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native... |
+| 2 | [n8n](https://bestmcp.it/agent-orchestration/n8n/?utm_source=github&utm_medium=list) | 213,660 | [see listing](https://bestmcp.it/agent-orchestration/n8n/?utm_source=github&utm_medium=list) | Fair-code workflow automation platform with native AI capabilities. Combine visual building with... |
+| 3 | [markitdown](https://bestmcp.it/multimedia-processing/markitdown/?utm_source=github&utm_medium=list) | 202,497 | [see listing](https://bestmcp.it/multimedia-processing/markitdown/?utm_source=github&utm_medium=list) | Python tool for converting files and office documents to Markdown. |
+| 4 | [AutoGPT](https://bestmcp.it/agent-orchestration/autogpt/?utm_source=github&utm_medium=list) | 188,274 | [see listing](https://bestmcp.it/agent-orchestration/autogpt/?utm_source=github&utm_medium=list) | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the... |
+| 5 | [dify](https://bestmcp.it/agent-orchestration/dify/?utm_source=github&utm_medium=list) | 162,867 | [see listing](https://bestmcp.it/agent-orchestration/dify/?utm_source=github&utm_medium=list) | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative... |
+| 6 | [open-webui](https://bestmcp.it/mcp-client/open-webui/?utm_source=github&utm_medium=list) | 160,718 | [see listing](https://bestmcp.it/mcp-client/open-webui/?utm_source=github&utm_medium=list) | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| 7 | [graphify (Graphify-Labs)](https://bestmcp.it/code-analysis/graphify-graphify-labs/?utm_source=github&utm_medium=list) | 156,694 | [see listing](https://bestmcp.it/code-analysis/graphify-graphify-labs/?utm_source=github&utm_medium=list) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph... |
+| 8 | [Browser Use](https://bestmcp.it/browser-automation/browser-use-browser-use/?utm_source=github&utm_medium=list) | 123,321 | `uvx browser-use` | Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, 1 of 7. |
+| 9 | [paperclip](https://bestmcp.it/agent-orchestration/paperclip/?utm_source=github&utm_medium=list) | 121,334 | [see listing](https://bestmcp.it/agent-orchestration/paperclip/?utm_source=github&utm_medium=list) | The open-source app everyone uses to manage agents at work |
+| 10 | [Gemini CLI](https://bestmcp.it/command-line/gemini-cli-google-gemini/?utm_source=github&utm_medium=list) | 109,925 | [see listing](https://bestmcp.it/command-line/gemini-cli-google-gemini/?utm_source=github&utm_medium=list) | An open-source AI agent that brings the power of Gemini directly into your terminal. |
+| 11 | [Scrapling MCP Server](https://bestmcp.it/web-scraping/scrapling-mcp-server/?utm_source=github&utm_medium=list) | 109,177 | `uvx scrapling` | 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale... |
+| 12 | [HyperFrames by HeyGen](https://bestmcp.it/browser-automation/hyperframes-by-heygen/?utm_source=github&utm_medium=list) | 95,350 | [see listing](https://bestmcp.it/browser-automation/hyperframes-by-heygen/?utm_source=github&utm_medium=list) | Open-source AI video editor: edit your own footage, or create and remake any video with Claude... |
+| 13 | [PaddleOCR](https://bestmcp.it/image-video-processing/paddleocr/?utm_source=github&utm_medium=list) | 94,285 | [see listing](https://bestmcp.it/image-video-processing/paddleocr/?utm_source=github&utm_medium=list) | Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR... |
+| 14 | [OmniRoute](https://bestmcp.it/agent-orchestration/omniroute/?utm_source=github&utm_medium=list) | 93,719 | [see listing](https://bestmcp.it/agent-orchestration/omniroute/?utm_source=github&utm_medium=list) | ~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One... |
+| 15 | [World Monitor](https://bestmcp.it/data-platforms/world-monitor/?utm_source=github&utm_medium=list) | 93,499 | [see listing](https://bestmcp.it/data-platforms/world-monitor/?utm_source=github&utm_medium=list) | Open-source real-time global intelligence dashboard, REST API, and MCP server - live geopolitics... |
+| 16 | [ruflo](https://bestmcp.it/agent-orchestration/ruflo/?utm_source=github&utm_medium=list) | 84,181 | `npx -y ruflo` | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous... |
+| 17 | [headroom](https://bestmcp.it/coding-agents/headroom/?utm_source=github&utm_medium=list) | 81,977 | [see listing](https://bestmcp.it/coding-agents/headroom/?utm_source=github&utm_medium=list) | Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for... |
+| 18 | [netdata](https://bestmcp.it/monitoring/netdata/?utm_source=github&utm_medium=list) | 81,850 | [see listing](https://bestmcp.it/monitoring/netdata/?utm_source=github&utm_medium=list) | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM... |
+| 19 | [codegraph](https://bestmcp.it/code-analysis/codegraph/?utm_source=github&utm_medium=list) | 80,117 | `npx -y @colbymchenry/codegraph` | Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini... |
+| 20 | [Front-End Checklist](https://bestmcp.it/autonomous-agents/front-end-checklist/?utm_source=github&utm_medium=list) | 74,996 | [see listing](https://bestmcp.it/autonomous-agents/front-end-checklist/?utm_source=github&utm_medium=list) | 🗂 The essential checklist for modern web development, for humans and AI agents |
+| 21 | [cline](https://bestmcp.it/coding-agents/cline/?utm_source=github&utm_medium=list) | 72,187 | [see listing](https://bestmcp.it/coding-agents/cline/?utm_source=github&utm_medium=list) | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. |
+| 22 | [anything-llm](https://bestmcp.it/rag-systems/anything-llm/?utm_source=github&utm_medium=list) | 69,117 | [see listing](https://bestmcp.it/rag-systems/anything-llm/?utm_source=github&utm_medium=list) | Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful... |
+| 23 | [Context7](https://bestmcp.it/coding-agents/context7-2/?utm_source=github&utm_medium=list) | 66,307 | `npx -y @upstash/context7-mcp` | Context7 Platform -- Up-to-date docs for AI agents |
+| 24 | [Chrome DevTools MCP](https://bestmcp.it/browser-automation/chrome-devtools-mcp/?utm_source=github&utm_medium=list) | 63,495 | `npx -y chrome-devtools-mcp` | Chrome DevTools MCP is an MCP server that lets coding agents such as Claude, Cursor, Copilot and... |
+| 25 | [crewAI](https://bestmcp.it/agent-orchestration/crewai/?utm_source=github&utm_medium=list) | 61,791 | [see listing](https://bestmcp.it/agent-orchestration/crewai/?utm_source=github&utm_medium=list) | Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative... |
 <!-- top:end -->
 
 ## Just added
 
 <!-- latest:start -->
+- [AnyToSpeech](https://bestmcp.it/audio-processing/anytospeech/?utm_source=github&utm_medium=list): Generate speech, transcribe, translate, and analyze your voice — all in one place.
+- [Slidepost](https://bestmcp.it/social-media/slidepost/?utm_source=github&utm_medium=list): Make and edit TikTok and Instagram carousels for your app from Claude, Cursor or ChatGPT.
+- [Screenies](https://bestmcp.it/developer-tools/screenies/?utm_source=github&utm_medium=list): Generate, redesign, and localize App Store and Google Play screenshots from your app captures.
+- [Sawell: AI Job Agent](https://bestmcp.it/developer-tools/sawell-ai-job-agent/?utm_source=github&utm_medium=list): Your AI job agent: search jobs, save them and track your applications and Auto Apply on Sawell.
+- [Repliqo](https://bestmcp.it/developer-tools/repliqo/?utm_source=github&utm_medium=list): Shared email for people and AI agents: read, triage, draft and send mail in your team's inboxes.
+- [Queber](https://bestmcp.it/developer-tools/queber/?utm_source=github&utm_medium=list): Schedule Reddit posts, check removals and reply to comments via Queber Desktop browser profiles
+- [Pintak](https://bestmcp.it/developer-tools/pintak/?utm_source=github&utm_medium=list): Manage content reviews with your AI, from draft to sign-off
+- [Kalance](https://bestmcp.it/developer-tools/kalance/?utm_source=github&utm_medium=list): Log meals and check calories, macros and goals in your Kalance food diary. Free account needed.
+- [Ghostkey](https://bestmcp.it/developer-tools/ghostkey/?utm_source=github&utm_medium=list): Read and edit your novels in Ghostkey: chapters, notes, world bible, outlines and plot boards.
+- [CabDesign](https://bestmcp.it/developer-tools/cabdesign/?utm_source=github&utm_medium=list): Design cabinet rooms and work on your CabDesign projects from Claude, Claude Code or Codex CLI.
+- [BrightTurn](https://bestmcp.it/developer-tools/brightturn/?utm_source=github&utm_medium=list): Search for roles in your assistant. BrightTurn remembers what you saw and why.
+- [Aufilm](https://bestmcp.it/developer-tools/aufilm/?utm_source=github&utm_medium=list): Film production planning in chat: first production free, with breakdown, schedule, DOOD and budget.
+- [arrigo eSIM](https://bestmcp.it/developer-tools/arrigo-esim/?utm_source=github&utm_medium=list): Travel eSIM data plans for 180+ countries: find a plan, get a checkout link, install, check data.
+- [ShotClue](https://bestmcp.it/developer-tools/shotclue/?utm_source=github&utm_medium=list): Search and read your ShotClue cards, and propose reminders or notes you confirm on your phone.
+- [Social Scraper](https://bestmcp.it/web-scraping/social-scraper/?utm_source=github&utm_medium=list): Public posts, profiles, comments and video from 17 social networks, for your AI app.
 <!-- latest:end -->
 
 ## Categories
@@ -45,6 +87,80 @@ The 25 most starred servers across all categories. Updated every day.
 Every category has its own top 25 list.
 
 <!-- categories:start -->
+| Category | Servers | Top list |
+|---|---|---|
+| [Agent Orchestration](https://bestmcp.it/categories/agent-orchestration/?utm_source=github&utm_medium=list) | 3,300+ | [Top 25](categories/agent-orchestration.md) |
+| [API Testing](https://bestmcp.it/categories/api-testing/?utm_source=github&utm_medium=list) | 1,200+ | [Top 25](categories/api-testing.md) |
+| [App Automation](https://bestmcp.it/categories/app-automation/?utm_source=github&utm_medium=list) | 1,700+ | [Top 25](categories/app-automation.md) |
+| [Art & Culture](https://bestmcp.it/categories/art-culture/?utm_source=github&utm_medium=list) | 300+ | [Top 25](categories/art-culture.md) |
+| [Audio Processing](https://bestmcp.it/categories/audio-processing/?utm_source=github&utm_medium=list) | 900+ | [Top 25](categories/audio-processing.md) |
+| [Autonomous Agents](https://bestmcp.it/categories/autonomous-agents/?utm_source=github&utm_medium=list) | 5,500+ | [Top 25](categories/autonomous-agents.md) |
+| [Bioinformatics](https://bestmcp.it/categories/bioinformatics/?utm_source=github&utm_medium=list) | 300+ | [Top 25](categories/bioinformatics.md) |
+| [Blockchain](https://bestmcp.it/categories/blockchain/?utm_source=github&utm_medium=list) | 600+ | [Top 25](categories/blockchain.md) |
+| [Browser Automation](https://bestmcp.it/categories/browser-automation/?utm_source=github&utm_medium=list) | 2,100+ | [Top 25](categories/browser-automation.md) |
+| [Calendar Management](https://bestmcp.it/categories/calendar-management/?utm_source=github&utm_medium=list) | 400+ | [Top 25](categories/calendar-management.md) |
+| [CI/CD & DevOps](https://bestmcp.it/categories/cicd-devops/?utm_source=github&utm_medium=list) | 1,100+ | [Top 25](categories/cicd-devops.md) |
+| [Cloud Platforms](https://bestmcp.it/categories/cloud-platforms/?utm_source=github&utm_medium=list) | 1,300+ | [Top 25](categories/cloud-platforms.md) |
+| [Cloud Storage](https://bestmcp.it/categories/cloud-storage/?utm_source=github&utm_medium=list) | 200+ | [Top 25](categories/cloud-storage.md) |
+| [Code Analysis](https://bestmcp.it/categories/code-analysis/?utm_source=github&utm_medium=list) | 2,700+ | [Top 25](categories/code-analysis.md) |
+| [Code Execution](https://bestmcp.it/categories/code-execution/?utm_source=github&utm_medium=list) | 600+ | [Top 25](categories/code-execution.md) |
+| [Coding Agents](https://bestmcp.it/categories/coding-agents/?utm_source=github&utm_medium=list) | 7,600+ | [Top 25](categories/coding-agents.md) |
+| [Command Line](https://bestmcp.it/categories/command-line/?utm_source=github&utm_medium=list) | 2,800+ | [Top 25](categories/command-line.md) |
+| [Communication](https://bestmcp.it/categories/communication/?utm_source=github&utm_medium=list) | 2,100+ | [Top 25](categories/communication.md) |
+| [Content Management Systems](https://bestmcp.it/categories/content-management-systems/?utm_source=github&utm_medium=list) | 800+ | [Top 25](categories/content-management-systems.md) |
+| [Cryptocurrency](https://bestmcp.it/categories/cryptocurrency/?utm_source=github&utm_medium=list) | 1,000+ | [Top 25](categories/cryptocurrency.md) |
+| [Customer Data Platforms](https://bestmcp.it/categories/customer-data-platforms/?utm_source=github&utm_medium=list) | 400+ | [Top 25](categories/customer-data-platforms.md) |
+| [Customer Support](https://bestmcp.it/categories/customer-support/?utm_source=github&utm_medium=list) | 300+ | [Top 25](categories/customer-support.md) |
+| [Data Platforms](https://bestmcp.it/categories/data-platforms/?utm_source=github&utm_medium=list) | 1,000+ | [Top 25](categories/data-platforms.md) |
+| [Databases](https://bestmcp.it/categories/databases/?utm_source=github&utm_medium=list) | 3,200+ | [Top 25](categories/databases.md) |
+| [Developer Tools](https://bestmcp.it/categories/developer-tools/?utm_source=github&utm_medium=list) | 3,700+ | [Top 25](categories/developer-tools.md) |
+| [Documentation Access](https://bestmcp.it/categories/documentation-access/?utm_source=github&utm_medium=list) | 1,100+ | [Top 25](categories/documentation-access.md) |
+| [E-commerce & Retail](https://bestmcp.it/categories/e-commerce-retail/?utm_source=github&utm_medium=list) | 1,100+ | [Top 25](categories/e-commerce-retail.md) |
+| [Education & Learning Tools](https://bestmcp.it/categories/education-learning-tools/?utm_source=github&utm_medium=list) | 900+ | [Top 25](categories/education-learning-tools.md) |
+| [Embedded system](https://bestmcp.it/categories/embedded-system/?utm_source=github&utm_medium=list) | 1,000+ | [Top 25](categories/embedded-system.md) |
+| [Entertainment & Media](https://bestmcp.it/categories/entertainment-media/?utm_source=github&utm_medium=list) | 400+ | [Top 25](categories/entertainment-media.md) |
+| [ERP Systems](https://bestmcp.it/categories/erp-systems/?utm_source=github&utm_medium=list) | 700+ | [Top 25](categories/erp-systems.md) |
+| [Feature Flags](https://bestmcp.it/categories/feature-flags/?utm_source=github&utm_medium=list) | 20 | [Top 20](categories/feature-flags.md) |
+| [File Systems](https://bestmcp.it/categories/file-systems/?utm_source=github&utm_medium=list) | 400+ | [Top 25](categories/file-systems.md) |
+| [Finance](https://bestmcp.it/categories/finance/?utm_source=github&utm_medium=list) | 2,700+ | [Top 25](categories/finance.md) |
+| [Fitness Tracking](https://bestmcp.it/categories/fitness-tracking/?utm_source=github&utm_medium=list) | 400+ | [Top 25](categories/fitness-tracking.md) |
+| [Games & Gamification](https://bestmcp.it/categories/games-gamification/?utm_source=github&utm_medium=list) | 1,900+ | [Top 25](categories/games-gamification.md) |
+| [Government Data](https://bestmcp.it/categories/government-data/?utm_source=github&utm_medium=list) | 600+ | [Top 25](categories/government-data.md) |
+| [Health & Wellness](https://bestmcp.it/categories/health-wellness/?utm_source=github&utm_medium=list) | 700+ | [Top 25](categories/health-wellness.md) |
+| [Home Automation & IoT](https://bestmcp.it/categories/home-automation-iot/?utm_source=github&utm_medium=list) | 600+ | [Top 25](categories/home-automation-iot.md) |
+| [Image & Video Processing](https://bestmcp.it/categories/image-video-processing/?utm_source=github&utm_medium=list) | 3,600+ | [Top 25](categories/image-video-processing.md) |
+| [Knowledge & Memory](https://bestmcp.it/categories/knowledge-memory/?utm_source=github&utm_medium=list) | 4,100+ | [Top 25](categories/knowledge-memory.md) |
+| [Language Translation](https://bestmcp.it/categories/language-translation/?utm_source=github&utm_medium=list) | 200+ | [Top 25](categories/language-translation.md) |
+| [Legal & Compliance](https://bestmcp.it/categories/legal-compliance/?utm_source=github&utm_medium=list) | 800+ | [Top 25](categories/legal-compliance.md) |
+| [Location Services](https://bestmcp.it/categories/location-services/?utm_source=github&utm_medium=list) | 400+ | [Top 25](categories/location-services.md) |
+| [Marketing](https://bestmcp.it/categories/marketing/?utm_source=github&utm_medium=list) | 1,400+ | [Top 25](categories/marketing.md) |
+| [MCP client](https://bestmcp.it/categories/mcp-client/?utm_source=github&utm_medium=list) |  | [Top 25](categories/mcp-client.md) |
+| [Monitoring](https://bestmcp.it/categories/monitoring/?utm_source=github&utm_medium=list) | 600+ | [Top 25](categories/monitoring.md) |
+| [Multimedia Processing](https://bestmcp.it/categories/multimedia-processing/?utm_source=github&utm_medium=list) | 1,600+ | [Top 25](categories/multimedia-processing.md) |
+| [Note Taking](https://bestmcp.it/categories/note-taking/?utm_source=github&utm_medium=list) | 1,200+ | [Top 25](categories/note-taking.md) |
+| [Observability](https://bestmcp.it/categories/observability/?utm_source=github&utm_medium=list) | 800+ | [Top 25](categories/observability.md) |
+| [Open Data](https://bestmcp.it/categories/open-data/?utm_source=github&utm_medium=list) | 500+ | [Top 25](categories/open-data.md) |
+| [OS Automation](https://bestmcp.it/categories/os-automation/?utm_source=github&utm_medium=list) | 3,200+ | [Top 25](categories/os-automation.md) |
+| [Penetration Testing](https://bestmcp.it/categories/penetration-testing/?utm_source=github&utm_medium=list) | 900+ | [Top 25](categories/penetration-testing.md) |
+| [Project Management](https://bestmcp.it/categories/project-management/?utm_source=github&utm_medium=list) | 1,500+ | [Top 25](categories/project-management.md) |
+| [RAG Systems](https://bestmcp.it/categories/rag-systems/?utm_source=github&utm_medium=list) | 2,000+ | [Top 25](categories/rag-systems.md) |
+| [Research & Data](https://bestmcp.it/categories/research-data/?utm_source=github&utm_medium=list) | 1,300+ | [Top 25](categories/research-data.md) |
+| [Search](https://bestmcp.it/categories/search/?utm_source=github&utm_medium=list) | 1,000+ | [Top 25](categories/search.md) |
+| [Security](https://bestmcp.it/categories/security/?utm_source=github&utm_medium=list) | 3,300+ | [Top 25](categories/security.md) |
+| [Shell Access](https://bestmcp.it/categories/shell-access/?utm_source=github&utm_medium=list) | 800+ | [Top 25](categories/shell-access.md) |
+| [Social Media](https://bestmcp.it/categories/social-media/?utm_source=github&utm_medium=list) | 1,300+ | [Top 25](categories/social-media.md) |
+| [Speech Processing](https://bestmcp.it/categories/speech-processing/?utm_source=github&utm_medium=list) | 500+ | [Top 25](categories/speech-processing.md) |
+| [Sports](https://bestmcp.it/categories/sports/?utm_source=github&utm_medium=list) | 100+ | [Top 25](categories/sports.md) |
+| [Testing & QA Tools](https://bestmcp.it/categories/testing-qa-tools/?utm_source=github&utm_medium=list) | 1,000+ | [Top 25](categories/testing-qa-tools.md) |
+| [Text Summarization](https://bestmcp.it/categories/text-summarization/?utm_source=github&utm_medium=list) | 53 | [Top 25](categories/text-summarization.md) |
+| [Text-to-Speech](https://bestmcp.it/categories/text-to-speech/?utm_source=github&utm_medium=list) | 200+ | [Top 25](categories/text-to-speech.md) |
+| [Travel & Transportation](https://bestmcp.it/categories/travel-transportation/?utm_source=github&utm_medium=list) | 600+ | [Top 25](categories/travel-transportation.md) |
+| [Vector Databases](https://bestmcp.it/categories/vector-databases/?utm_source=github&utm_medium=list) | 400+ | [Top 25](categories/vector-databases.md) |
+| [Version Control](https://bestmcp.it/categories/version-control/?utm_source=github&utm_medium=list) | 700+ | [Top 25](categories/version-control.md) |
+| [Virtualization](https://bestmcp.it/categories/virtualization/?utm_source=github&utm_medium=list) | 900+ | [Top 25](categories/virtualization.md) |
+| [Weather Services](https://bestmcp.it/categories/weather-services/?utm_source=github&utm_medium=list) | 200+ | [Top 25](categories/weather-services.md) |
+| [Web Scraping](https://bestmcp.it/categories/web-scraping/?utm_source=github&utm_medium=list) | 900+ | [Top 25](categories/web-scraping.md) |
+| [Web3 & Decentralized Tech](https://bestmcp.it/categories/web3-decentralized-tech/?utm_source=github&utm_medium=list) | 100+ | [Top 25](categories/web3-decentralized-tech.md) |
 <!-- categories:end -->
 
 ## Use it from your AI client

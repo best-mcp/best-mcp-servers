@@ -1,0 +1,19 @@
+name: reply to suggestions
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    steps:
+      - if: contains(github.event.issue.labels.*.name, 'suggest-server')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          URL: ${{ github.event.issue.html_url }}
+        run: |
+          gh issue comment "$URL" --body "Thanks. The suggestion goes through the same automatic checks as every other server, with no guarantee of inclusion. Is it your project and you want to manage its listing? Use the submit form: https://bestmcp.it/listings/create/?utm_source=github&utm_medium=issue"

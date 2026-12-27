@@ -1,5 +1,7 @@
 # Best MCP: the MCP server directory
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-best-mcp-best-mcp-servers-940daa16/badge.svg)](https://www.tensorblock.co/mcp/servers/github-best-mcp-best-mcp-servers-940daa16)
+
 **70,000+ Model Context Protocol servers in 72 categories**, with install commands, remote endpoints and auth type. Updated every day.
 
 [Browse the directory](https://bestmcp.it/?utm_source=github&utm_medium=readme) · [Categories](https://bestmcp.it/categories/?utm_source=github&utm_medium=readme) · [Free MCP tools](https://bestmcp.it/pages/free-tools/?utm_source=github&utm_medium=readme) · [Submit your server](https://bestmcp.it/listings/create/?utm_source=github&utm_medium=readme)

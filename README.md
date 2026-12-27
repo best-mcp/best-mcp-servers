@@ -177,6 +177,12 @@ Claude Code:
 claude mcp add --transport http bestmcp https://bestmcp.it/mcp
 ```
 
+Tools: `search_servers` to find MCP servers in the directory, and `get_server` to get a server's details and install command.
+
+Also listed in the official MCP registry as `io.github.best-mcp/directory`, on [Glama](https://glama.ai/mcp/connectors/io.github.best-mcp/directory) and on [LobeHub](https://lobehub.com/mcp/best-mcp-best-mcp-servers).
+
+[![Best MCP directory on Glama](https://glama.ai/mcp/connectors/io.github.best-mcp/directory/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.best-mcp/directory)
+
 ## List your server
 
 Open the [submit form](https://bestmcp.it/listings/create/?utm_source=github&utm_medium=readme). A free listing needs the Best MCP badge on your site or README.

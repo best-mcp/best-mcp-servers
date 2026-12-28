@@ -45,14 +45,14 @@ def hub(page):
     table = re.search(r"<table>.*?</table>", page, re.S)
     for tr in re.findall(r"<tr>(.*?)</tr>", table.group(0) if table else "", re.S):
         td = re.findall(r"<td>(.*?)</td>", tr, re.S)
-        link = re.match(rf'\s*<a href="({LISTING})">(.*?)</a>', td[1], re.S) if len(td) == 7 else None
+        link = re.match(rf'\s*<a href="({LISTING})">(.*?)</a>', td[1], re.S) if len(td) >= 7 else None  # the site adds columns before Description
         if not link:
             continue
         install = html.unescape(re.sub(r"<[^>]+>", "", td[5])).strip()
         if install == "n/a" or len(install) > 80 or re.search(r"[|`\n]", install):
             install = ""
         rows.append({"url": link.group(1), "name": clean(link.group(2), 60), "stars": int(td[2].strip().replace(",", "") or 0),
-                     "transport": clean(td[3], 20), "auth": clean(td[4], 30), "install": install, "desc": clean(td[6])})
+                     "transport": clean(td[3], 20), "auth": clean(td[4], 30), "install": install, "desc": clean(td[-1])})
     return (int(count.group(1).replace(",", "")) if count else None), rows
 
 

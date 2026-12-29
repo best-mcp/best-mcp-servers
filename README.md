@@ -66,20 +66,20 @@ The 25 most starred servers across all categories. Updated every day.
 
 <!-- latest:start -->
 - [AnyToSpeech](https://bestmcp.it/audio-processing/anytospeech/?utm_source=github&utm_medium=list): Generate speech, transcribe, translate, and analyze your voice, all in one place.
-- [Google Core Web Vitals by GEOAIPilot](https://bestmcp.it/developer-tools/google-core-web-vitals-by-geoaipilot/?utm_source=github&utm_medium=list): Core Web Vitals from real Chrome visits, site comparisons and PageSpeed lab tests. Google sign-in.
-- [GenXQR](https://bestmcp.it/developer-tools/genxqr/?utm_source=github&utm_medium=list): Make and edit dynamic QR codes, including UPI payment codes, and see scans by day, city and device.
-- [Fr8a](https://bestmcp.it/developer-tools/fr8a/?utm_source=github&utm_medium=list): Road freight in Europe: describe a load, find carriers; the shipper approves sending the request.
-- [Find Me A Podcast](https://bestmcp.it/audio-processing/find-me-a-podcast/?utm_source=github&utm_medium=list): Search 760+ health & wellness podcasts that accept guests, and claim or update your show.
-- [EmpTleg](https://bestmcp.it/developer-tools/emptleg/?utm_source=github&utm_medium=list): Search private jet empty legs, one trip at a time. Requires an EmpTleg Premium membership.
-- [CrossCensus](https://bestmcp.it/developer-tools/crosscensus/?utm_source=github&utm_medium=list): Official census figures of many countries, from regions to neighbourhoods, each with its source.
-- [CAIRN MCP: Capital Allocators](https://bestmcp.it/developer-tools/cairn-mcp-capital-allocators/?utm_source=github&utm_medium=list): Find LPs, family offices, HNWIs and VCs deploying now, with deals, thesis and events they attend.
-- [Balti](https://bestmcp.it/developer-tools/balti/?utm_source=github&utm_medium=list): Manage files in S3-compatible storage (S3, R2, Spaces and more) and purge the CDN cache.
-- [AskMySocials](https://bestmcp.it/social-media/askmysocials/?utm_source=github&utm_medium=list): Use LinkedIn, X, Reddit, Threads and Substack from Claude or ChatGPT: post, reply, DM, analytics.
-- [Artifact](https://bestmcp.it/developer-tools/artifact/?utm_source=github&utm_medium=list): Steer your agents with current company directives before they answer.
-- [Analyst Dan](https://bestmcp.it/e-commerce-retail/analyst-dan/?utm_source=github&utm_medium=list): Retail analyst for your shop: sales, stock, prices and ads. Works with Shopify or your own files.
-- [Zulink](https://bestmcp.it/marketing/zulink/?utm_source=github&utm_medium=list): Create branded short links on your own domain and read cookieless click analytics.
-- [Agility Agent Time](https://bestmcp.it/developer-tools/agility-agent-time/?utm_source=github&utm_medium=list): Track AI task duration, human review time and handoffs. Compare effort across projects and models.
-- [Agility Agent CRM](https://bestmcp.it/customer-data-platforms/agility-agent-crm/?utm_source=github&utm_medium=list): Find and update shared contacts, log customer meetings and track lifecycle stages across AI agents.
+- [ClipAlytics](https://bestmcp.it/developer-tools/clipalytics/?utm_source=github&utm_medium=list): Sales insights, shoot planning and catalogue management for adult clip creators.
+- [Celerk](https://bestmcp.it/developer-tools/celerk/?utm_source=github&utm_medium=list): Search and summarize your Celerk tasks, decisions, meetings, questions and notes, and add new ones.
+- [BeatCompetitors account](https://bestmcp.it/developer-tools/beatcompetitors-account/?utm_source=github&utm_medium=list): Run BeatCompetitors tools in your workspace and act on what they find, after you sign in.
+- [BayesBook](https://bestmcp.it/sports/bayesbook/?utm_source=github&utm_medium=list): NBA, NFL, NHL, MLB, UFC and tennis data as clean tables, updated nightly, queried with SQL.
+- [Apollo Exporter](https://bestmcp.it/developer-tools/apollo-exporter/?utm_source=github&utm_medium=list): Turn Apollo.io search URLs into CSV: people, companies, emails, phones. Not made by Apollo.io.
+- [Review Rover](https://bestmcp.it/developer-tools/review-rover/?utm_source=github&utm_medium=list): Read and reply to Google reviews, send review requests, and track customer feedback.
+- [FootballGPT](https://bestmcp.it/sports/footballgpt/?utm_source=github&utm_medium=list): FM27 tactic checks, role lookup and football session plans, with links to animated practices.
+- [DontCode](https://bestmcp.it/developer-tools/dontcode/?utm_source=github&utm_medium=list): DontCode builds and runs web apps. Start one, check on it and ask Insight for changes.
+- [Clino: my household](https://bestmcp.it/developer-tools/clino-my-household/?utm_source=github&utm_medium=list): Your own household help in Switzerland: monthly cost, what is still open, hours to confirm.
+- [OSMOSIS (serviceroad.ca)](https://bestmcp.it/developer-tools/osmosis-serviceroad-ca/?utm_source=github&utm_medium=list): The only custom self-building workspace. Query records and files, or prepare changes for approval.
+- [trustLayers Proof](https://bestmcp.it/developer-tools/trustlayers-proof/?utm_source=github&utm_medium=list): Proven memory for AI agents: files, rules and decisions with a date anyone can verify.
+- [Mops](https://bestmcp.it/developer-tools/mops/?utm_source=github&utm_medium=list): Hand work to your Mops crew from any AI app. Risky actions are held for your OK.
+- [Escala Envíos (con tu cuenta)](https://bestmcp.it/developer-tools/escala-envios-con-tu-cuenta/?utm_source=github&utm_medium=list): Cotizá con Andreani y Correo Argentino desde tu código postal y con tu caja. Pide cuenta de Escala.
+- [Torvan](https://bestmcp.it/developer-tools/torvan/?utm_source=github&utm_medium=list): Build, test and run workflows, AI agents and Low-Code automations, and see how each run went.
 <!-- latest:end -->
 
 ## Categories

@@ -18,8 +18,8 @@ TOP_COUNT = 25
 LATEST_COUNT = 15
 BANNED_SLUGS = ("qduijvh04", "kendallwashington77")
 BADGES = (
-    "glama.ai/mcp/servers/best-mcp/best-mcp-servers/badge",
-    "bestmcp.it/badge.svg?campaign=badge",
+    "glama.ai/mcp/connectors/io.github.best-mcp/directory/badges/score.svg",
+    "bestmcp.it/badge/listed.svg",
     "lobehub.com/badge/mcp/best-mcp-best-mcp-servers",
     "mcp-index.tensorblock.co/v1/servers/"
     "github-best-mcp-best-mcp-servers-940daa16/badge.svg",

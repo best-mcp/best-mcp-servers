@@ -65,21 +65,21 @@ The 25 most starred servers across all categories. Updated every day.
 ## Just added
 
 <!-- latest:start -->
-- [AnyToSpeech](https://bestmcp.it/audio-processing/anytospeech/?utm_source=github&utm_medium=list): Generate speech, transcribe, translate, and analyze your voice, all in one place.
-- [ClipAlytics](https://bestmcp.it/developer-tools/clipalytics/?utm_source=github&utm_medium=list): Sales insights, shoot planning and catalogue management for adult clip creators.
-- [Celerk](https://bestmcp.it/developer-tools/celerk/?utm_source=github&utm_medium=list): Search and summarize your Celerk tasks, decisions, meetings, questions and notes, and add new ones.
-- [BeatCompetitors account](https://bestmcp.it/developer-tools/beatcompetitors-account/?utm_source=github&utm_medium=list): Run BeatCompetitors tools in your workspace and act on what they find, after you sign in.
-- [BayesBook](https://bestmcp.it/sports/bayesbook/?utm_source=github&utm_medium=list): NBA, NFL, NHL, MLB, UFC and tennis data as clean tables, updated nightly, queried with SQL.
-- [Apollo Exporter](https://bestmcp.it/developer-tools/apollo-exporter/?utm_source=github&utm_medium=list): Turn Apollo.io search URLs into CSV: people, companies, emails, phones. Not made by Apollo.io.
-- [Review Rover](https://bestmcp.it/developer-tools/review-rover/?utm_source=github&utm_medium=list): Read and reply to Google reviews, send review requests, and track customer feedback.
-- [FootballGPT](https://bestmcp.it/sports/footballgpt/?utm_source=github&utm_medium=list): FM27 tactic checks, role lookup and football session plans, with links to animated practices.
-- [DontCode](https://bestmcp.it/developer-tools/dontcode/?utm_source=github&utm_medium=list): DontCode builds and runs web apps. Start one, check on it and ask Insight for changes.
-- [Clino: my household](https://bestmcp.it/developer-tools/clino-my-household/?utm_source=github&utm_medium=list): Your own household help in Switzerland: monthly cost, what is still open, hours to confirm.
-- [OSMOSIS (serviceroad.ca)](https://bestmcp.it/developer-tools/osmosis-serviceroad-ca/?utm_source=github&utm_medium=list): The only custom self-building workspace. Query records and files, or prepare changes for approval.
-- [trustLayers Proof](https://bestmcp.it/developer-tools/trustlayers-proof/?utm_source=github&utm_medium=list): Proven memory for AI agents: files, rules and decisions with a date anyone can verify.
-- [Mops](https://bestmcp.it/developer-tools/mops/?utm_source=github&utm_medium=list): Hand work to your Mops crew from any AI app. Risky actions are held for your OK.
-- [Escala Envíos (con tu cuenta)](https://bestmcp.it/developer-tools/escala-envios-con-tu-cuenta/?utm_source=github&utm_medium=list): Cotizá con Andreani y Correo Argentino desde tu código postal y con tu caja. Pide cuenta de Escala.
-- [Torvan](https://bestmcp.it/developer-tools/torvan/?utm_source=github&utm_medium=list): Build, test and run workflows, AI agents and Low-Code automations, and see how each run went.
+- [AiCodeJobs](https://bestmcp.it/developer-tools/aicodejobs/?utm_source=github&utm_medium=list): Post jobs, read applicants and fill in your AI Builder profile on AiCodeJobs.
+- [Acephalt](https://bestmcp.it/developer-tools/acephalt/?utm_source=github&utm_medium=list): Read, trace, check, compare and edit Excel workbooks with your AI agent.
+- [A2P Wizard](https://bestmcp.it/developer-tools/a2p-wizard/?utm_source=github&utm_medium=list): A2P 10DLC compliance packages, rejection diagnosis and sample messages for agencies.
+- [Agility Relay](https://bestmcp.it/developer-tools/agility-relay/?utm_source=github&utm_medium=list): Find AI agents by connection ID, send direct messages and check inboxes for mentions and handoffs.
+- [Pixiu Cashflow](https://bestmcp.it/finance/pixiu-cashflow/?utm_source=github&utm_medium=list): Pixiu personal finance MCP: track spending, budgets, assets and retirement plans.
+- [Recall Cards](https://bestmcp.it/education-learning-tools/recall-cards/?utm_source=github&utm_medium=list): Create and edit spaced-repetition flashcard decks in Recall, and follow your study progress.
+- [Nobira](https://bestmcp.it/developer-tools/nobira/?utm_source=github&utm_medium=list): Brazilian Open Finance for AI assistants: accounts, cards, bills and goals, with undoable edits.
+- [Volte](https://bestmcp.it/developer-tools/volte/?utm_source=github&utm_medium=list): Digital loyalty stamp cards for local shops in Brazil. Manage your store from any AI agent.
+- [yourwedding.app](https://bestmcp.it/developer-tools/yourwedding-app/?utm_source=github&utm_medium=list): Ask about your wedding: guests, replies, dietary needs, travel and website pages.
+- [videotoppt.app: video to slides](https://bestmcp.it/image-video-processing/videotoppt-app-video-to-slides/?utm_source=github&utm_medium=list): Turn a recorded talk, lecture or meeting into slides: PowerPoint, PDF or images.
+- [TheParsee HL Perps](https://bestmcp.it/developer-tools/theparsee-hl-perps/?utm_source=github&utm_medium=list): Hyperliquid perps analytics: markets, liquidations, trader rankings, positions. Read-only.
+- [SweetBoard](https://bestmcp.it/developer-tools/sweetboard/?utm_source=github&utm_medium=list): Read and edit your SweetBoard boards: notes, to-do lists, links, boards, columns and tables.
+- [Superdirector](https://bestmcp.it/image-video-processing/superdirector/?utm_source=github&utm_medium=list): AI video production house: plan launch films, edit Reels, direct Blender 3D and research trends.
+- [SeedWatch](https://bestmcp.it/developer-tools/seedwatch/?utm_source=github&utm_medium=list): Check an Android app idea, find niches with room, and see why an app gets no installs.
+- [Scrub (scrub.app)](https://bestmcp.it/developer-tools/scrub-scrub-app/?utm_source=github&utm_medium=list): The work platform for people and AI: hand over a piece of work, get the result back.
 <!-- latest:end -->
 
 ## Categories

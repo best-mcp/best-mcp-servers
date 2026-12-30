@@ -181,7 +181,7 @@ Tools: `search_servers` to find MCP servers in the directory, and `get_server` t
 
 Also listed in the official MCP registry as `io.github.best-mcp/directory`, on [Glama](https://glama.ai/mcp/connectors/io.github.best-mcp/directory) and on [LobeHub](https://lobehub.com/mcp/best-mcp-best-mcp-servers).
 
-[![Best MCP directory on Glama](https://glama.ai/mcp/connectors/io.github.best-mcp/directory/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.best-mcp/directory) [![Listed on Best MCP](https://bestmcp.it/badge/listed.svg)](https://bestmcp.it/?utm_source=badge&utm_medium=site&utm_campaign=badge)
+[![Best MCP directory on Glama](https://glama.ai/mcp/connectors/io.github.best-mcp/directory/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.best-mcp/directory) [![Listed on Best MCP](https://bestmcp.it/badge/listed.svg)](https://bestmcp.it/?utm_source=badge&utm_medium=site&utm_campaign=badge) [![MCP Badge](https://lobehub.com/badge/mcp/best-mcp-best-mcp-servers)](https://lobehub.com/mcp/best-mcp-best-mcp-servers) [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-best-mcp-best-mcp-servers-940daa16/badge.svg)](https://www.tensorblock.co/mcp/servers/github-best-mcp-best-mcp-servers-940daa16)
 
 ## List your server
 

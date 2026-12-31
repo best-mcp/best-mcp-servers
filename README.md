@@ -65,21 +65,21 @@ The 25 most starred servers across all categories. Updated every day.
 ## Just added
 
 <!-- latest:start -->
-- [AiCodeJobs](https://bestmcp.it/developer-tools/aicodejobs/?utm_source=github&utm_medium=list): Post jobs, read applicants and fill in your AI Builder profile on AiCodeJobs.
-- [Acephalt](https://bestmcp.it/developer-tools/acephalt/?utm_source=github&utm_medium=list): Read, trace, check, compare and edit Excel workbooks with your AI agent.
-- [A2P Wizard](https://bestmcp.it/developer-tools/a2p-wizard/?utm_source=github&utm_medium=list): A2P 10DLC compliance packages, rejection diagnosis and sample messages for agencies.
-- [Agility Relay](https://bestmcp.it/developer-tools/agility-relay/?utm_source=github&utm_medium=list): Find AI agents by connection ID, send direct messages and check inboxes for mentions and handoffs.
-- [Pixiu Cashflow](https://bestmcp.it/finance/pixiu-cashflow/?utm_source=github&utm_medium=list): Pixiu personal finance MCP: track spending, budgets, assets and retirement plans.
-- [Recall Cards](https://bestmcp.it/education-learning-tools/recall-cards/?utm_source=github&utm_medium=list): Create and edit spaced-repetition flashcard decks in Recall, and follow your study progress.
-- [Nobira](https://bestmcp.it/developer-tools/nobira/?utm_source=github&utm_medium=list): Brazilian Open Finance for AI assistants: accounts, cards, bills and goals, with undoable edits.
-- [Volte](https://bestmcp.it/developer-tools/volte/?utm_source=github&utm_medium=list): Digital loyalty stamp cards for local shops in Brazil. Manage your store from any AI agent.
-- [yourwedding.app](https://bestmcp.it/developer-tools/yourwedding-app/?utm_source=github&utm_medium=list): Ask about your wedding: guests, replies, dietary needs, travel and website pages.
-- [videotoppt.app: video to slides](https://bestmcp.it/image-video-processing/videotoppt-app-video-to-slides/?utm_source=github&utm_medium=list): Turn a recorded talk, lecture or meeting into slides: PowerPoint, PDF or images.
-- [TheParsee HL Perps](https://bestmcp.it/developer-tools/theparsee-hl-perps/?utm_source=github&utm_medium=list): Hyperliquid perps analytics: markets, liquidations, trader rankings, positions. Read-only.
-- [SweetBoard](https://bestmcp.it/developer-tools/sweetboard/?utm_source=github&utm_medium=list): Read and edit your SweetBoard boards: notes, to-do lists, links, boards, columns and tables.
-- [Superdirector](https://bestmcp.it/image-video-processing/superdirector/?utm_source=github&utm_medium=list): AI video production house: plan launch films, edit Reels, direct Blender 3D and research trends.
-- [SeedWatch](https://bestmcp.it/developer-tools/seedwatch/?utm_source=github&utm_medium=list): Check an Android app idea, find niches with room, and see why an app gets no installs.
-- [Scrub (scrub.app)](https://bestmcp.it/developer-tools/scrub-scrub-app/?utm_source=github&utm_medium=list): The work platform for people and AI: hand over a piece of work, get the result back.
+- [Electricity Price API](https://bestmcp.it/developer-tools/electricity-price-api/?utm_source=github&utm_medium=list): Wholesale and household electricity prices by country and bidding zone
+- [Economy API](https://bestmcp.it/developer-tools/economy-api/?utm_source=github&utm_medium=list): Get official economic and market data with revisions. Sign in with OAuth or use a free sample key.
+- [Duomera (Odoo hosting)](https://bestmcp.it/erp-systems/duomera-odoo-hosting/?utm_source=github&utm_medium=list): Odoo hosting: read builds and logs, rebuild, back up, restore and upgrade your projects.
+- [DMtoLead](https://bestmcp.it/developer-tools/dmtolead/?utm_source=github&utm_medium=list): Omnichannel AI inbox for Instagram, WhatsApp, Messenger, Telegram, Shopify & calendar booking.
+- [designedbits](https://bestmcp.it/developer-tools/designedbits/?utm_source=github&utm_medium=list): Look up your designedbits events and create drafts with an agenda, polls, quizzes and surveys.
+- [CoPantry](https://bestmcp.it/developer-tools/copantry/?utm_source=github&utm_medium=list): Your household recipes, pantry, meal plan and shopping lists.
+- [Clienaro](https://bestmcp.it/developer-tools/clienaro/?utm_source=github&utm_medium=list): Read customers, deals and campaigns, and prepare drafts. A person approves the rest.
+- [Clackables](https://bestmcp.it/developer-tools/clackables/?utm_source=github&utm_medium=list): Finds 3D React components and gets their code. Needs a free account; Pro opens every component.
+- [Chemical API](https://bestmcp.it/developer-tools/chemical-api/?utm_source=github&utm_medium=list): Trade prices for industrial chemicals and fertilisers in America, Europe and Asia
+- [centomail](https://bestmcp.it/developer-tools/centomail/?utm_source=github&utm_medium=list): Search, read, organize, draft and send your centomail email. Set up domains, mailboxes and aliases.
+- [Carros.com](https://bestmcp.it/developer-tools/carros-com/?utm_source=github&utm_medium=list): Search cars whose seller posted or confirmed them in the last 90 days, and manage your listings
+- [Bug2Bounty](https://bestmcp.it/developer-tools/bug2bounty/?utm_source=github&utm_medium=list): Check your packages and products for CVEs: exploitation, KEV, EPSS, affected versions and fixes.
+- [Boring Data Platform](https://bestmcp.it/data-platforms/boring-data-platform/?utm_source=github&utm_medium=list): The govcon API built for AI agents. Federal procurement records through API and MCP.
+- [BlazeSQL](https://bestmcp.it/databases/blazesql/?utm_source=github&utm_medium=list): Query SQL Server, Azure SQL, Oracle, MySQL, Postgres, Redshift, SAP HANA & more
+- [Altiando](https://bestmcp.it/developer-tools/altiando/?utm_source=github&utm_medium=list): Your SEO and AI visibility: who AIs cite, what Google sees, what to fix. Paid plan required.
 <!-- latest:end -->
 
 ## Categories

@@ -65,21 +65,21 @@ The 25 most starred servers across all categories. Updated every day.
 ## Just added
 
 <!-- latest:start -->
-- [Electricity Price API](https://bestmcp.it/developer-tools/electricity-price-api/?utm_source=github&utm_medium=list): Wholesale and household electricity prices by country and bidding zone
-- [Economy API](https://bestmcp.it/developer-tools/economy-api/?utm_source=github&utm_medium=list): Get official economic and market data with revisions. Sign in with OAuth or use a free sample key.
-- [Duomera (Odoo hosting)](https://bestmcp.it/erp-systems/duomera-odoo-hosting/?utm_source=github&utm_medium=list): Odoo hosting: read builds and logs, rebuild, back up, restore and upgrade your projects.
-- [DMtoLead](https://bestmcp.it/developer-tools/dmtolead/?utm_source=github&utm_medium=list): Omnichannel AI inbox for Instagram, WhatsApp, Messenger, Telegram, Shopify & calendar booking.
-- [designedbits](https://bestmcp.it/developer-tools/designedbits/?utm_source=github&utm_medium=list): Look up your designedbits events and create drafts with an agenda, polls, quizzes and surveys.
-- [CoPantry](https://bestmcp.it/developer-tools/copantry/?utm_source=github&utm_medium=list): Your household recipes, pantry, meal plan and shopping lists.
-- [Clienaro](https://bestmcp.it/developer-tools/clienaro/?utm_source=github&utm_medium=list): Read customers, deals and campaigns, and prepare drafts. A person approves the rest.
-- [Clackables](https://bestmcp.it/developer-tools/clackables/?utm_source=github&utm_medium=list): Finds 3D React components and gets their code. Needs a free account; Pro opens every component.
-- [Chemical API](https://bestmcp.it/developer-tools/chemical-api/?utm_source=github&utm_medium=list): Trade prices for industrial chemicals and fertilisers in America, Europe and Asia
-- [centomail](https://bestmcp.it/developer-tools/centomail/?utm_source=github&utm_medium=list): Search, read, organize, draft and send your centomail email. Set up domains, mailboxes and aliases.
-- [Carros.com](https://bestmcp.it/developer-tools/carros-com/?utm_source=github&utm_medium=list): Search cars whose seller posted or confirmed them in the last 90 days, and manage your listings
-- [Bug2Bounty](https://bestmcp.it/developer-tools/bug2bounty/?utm_source=github&utm_medium=list): Check your packages and products for CVEs: exploitation, KEV, EPSS, affected versions and fixes.
-- [Boring Data Platform](https://bestmcp.it/data-platforms/boring-data-platform/?utm_source=github&utm_medium=list): The govcon API built for AI agents. Federal procurement records through API and MCP.
-- [BlazeSQL](https://bestmcp.it/databases/blazesql/?utm_source=github&utm_medium=list): Query SQL Server, Azure SQL, Oracle, MySQL, Postgres, Redshift, SAP HANA & more
-- [Altiando](https://bestmcp.it/developer-tools/altiando/?utm_source=github&utm_medium=list): Your SEO and AI visibility: who AIs cite, what Google sees, what to fix. Paid plan required.
+- [GetChirpo](https://bestmcp.it/developer-tools/getchirpo/?utm_source=github&utm_medium=list): Manage Instagram DM automations, inbox, contacts, campaigns, AI replies and bio pages by asking.
+- [Galantis Engine](https://bestmcp.it/developer-tools/galantis-engine/?utm_source=github&utm_medium=list): Send email and WhatsApp messages, see what became of each one, and work with your templates.
+- [FitConsent](https://bestmcp.it/developer-tools/fitconsent/?utm_source=github&utm_medium=list): Consent rates by country, Consent Mode health reports with fixes, and FitConsent documentation.
+- [EmailQo](https://bestmcp.it/communication/emailqo/?utm_source=github&utm_medium=list): Run cold email from Claude or ChatGPT: campaigns, leads, replies, warm-up. Sends wait for approval.
+- [Elglide](https://bestmcp.it/data-platforms/elglide/?utm_source=github&utm_medium=list): Snowflake ELT/ETL from chat: run pipelines into Snowflake, fix failed syncs, manage reverse ETL.
+- [DropTranscribe](https://bestmcp.it/developer-tools/droptranscribe/?utm_source=github&utm_medium=list): Speaker-diarized audio/video transcription, FTS5 search, and grounded Q&A via remote MCP.
+- [Doctavian](https://bestmcp.it/developer-tools/doctavian/?utm_source=github&utm_medium=list): Generate documents and manage signature envelopes through Doctavian.
+- [Delexi](https://bestmcp.it/developer-tools/delexi/?utm_source=github&utm_medium=list): Ask about your own Amazon shop: sales, ads, stock and shipments. Reads only.
+- [curatedapi exact calculators](https://bestmcp.it/developer-tools/curatedapi-exact-calculators/?utm_source=github&utm_medium=list): Exact calculators and e-invoice validators: loans, APR, Excel functions, leases, late payment
+- [Converted](https://bestmcp.it/multimedia-processing/converted/?utm_source=github&utm_medium=list): Ad accounts, GA4, first-party tracking and CRM data in your AI assistant: report, preview and apply.
+- [BothMap](https://bestmcp.it/developer-tools/bothmap/?utm_source=github&utm_medium=list): Read and update your company map: teams, processes, KPIs and decisions, shared by people and AI.
+- [Ballad](https://bestmcp.it/developer-tools/ballad/?utm_source=github&utm_medium=list): Marketing for founders: drafts from merged PRs in your voice, and which posts brought signups.
+- [ArkSouthern Workshop](https://bestmcp.it/developer-tools/arksouthern-workshop/?utm_source=github&utm_medium=list): Supervise ArkSouthern Workshop operators, sessions, projects, chats, and artifacts.
+- [ArgyChat](https://bestmcp.it/developer-tools/argychat/?utm_source=github&utm_medium=list): Read, search and reply to your WhatsApp Business chats through Meta's official Cloud API.
+- [AIAgents](https://bestmcp.it/developer-tools/aiagents/?utm_source=github&utm_medium=list): Read selected AIAgents work and return a draft for review.
 <!-- latest:end -->
 
 ## Categories
